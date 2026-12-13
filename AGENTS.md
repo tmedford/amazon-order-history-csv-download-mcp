@@ -162,3 +162,7 @@ See [CREDITS.md](CREDITS.md) for acknowledgments and contribution guidelines.
 
 - [AZAD](https://github.com/philipmulcahy/azad) - Inspiration (Chrome extension)
 - [ecommerce-order-history-csv-download-mcp-core](https://github.com/marcusquinn/ecommerce-order-history-csv-download-mcp-core) - Shared core (future)
+
+## Claude review loop
+
+Follow the "Claude review loop" section in CLAUDE.md for every pull request in this repo: request `@claude review`, fix findings, and repeat on each new head commit until the review is clean. Never merge without the owner's approval.
